@@ -1,0 +1,30 @@
+# OS
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Editor / tooling
+.claude/
+.vscode/
+.idea/
+*.swp
+
+# Secrets. Never commit these.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials*
+secrets*
+
+# Office and temp lock files
+**/.~lock.*
+**/~$*
+
+# Build artifacts
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
