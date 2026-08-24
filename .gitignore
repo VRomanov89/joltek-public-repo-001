@@ -28,3 +28,12 @@ dist/
 build/
 __pycache__/
 *.pyc
+
+# Ignition Gateway backups. NEVER commit these to a public repository.
+# A .gwbk is a zip containing the gateway's internal database, user sources with
+# password hashes, database and OPC connection credentials, private keystores
+# (.pfx) and device connections including PLC IP addresses.
+*.gwbk
+*.pfx
+*.jks
+*.keystore
